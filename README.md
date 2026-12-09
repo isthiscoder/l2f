@@ -1,2 +1,2 @@
 # l2F
-Welcome on L2Fclub (League2Fans club).
+Welcome on l2fclub (League2Fans club).
